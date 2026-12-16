@@ -8,8 +8,8 @@
 Array, Two Pointers, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 656 ms
-- **Memory:** 22.4 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
